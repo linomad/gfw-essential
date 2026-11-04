@@ -319,6 +319,7 @@
 .oaistatic.com
 .oaiusercontent.com
 .openai.com
+.openrouter.ai
 .openvpn.net
 .openvpn.org
 .patreon.com
