@@ -385,6 +385,7 @@
 .wikipedia.org
 .wireguard.com
 .withgoogle.com
+.workers.dev
 .wsj.com
 .wsj.net
 .www.bing.com
